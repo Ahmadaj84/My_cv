@@ -1,0 +1,64 @@
+<!-- base.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="initial-scale=1, width=device-width"/>
+    <title>{% block title %}My Website{% endblock %}</title>
+
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Your existing CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='global.css') }}"/>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}"/>
+    <link rel="stylesheet" href="{{ url_for('static', filename='c-v-page-2.css') }}"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arial:wght@400&display=swap"/>
+
+</head>
+<body>
+    <div class="cv-page">
+
+    <header class="heder1">
+        <div class="logo-frame">
+            <b class="logo3">Logo</b>
+        </div>
+        <div class="frame-parent2">
+            <nav class="experience-parent">
+                <a href="/cv2" class="experience5" id="experienceText">Experience</a>
+
+
+                <div class="education1">Education</div>
+                <div class="contacts2">Contacts</div>
+            </nav>
+            <div class="line-container">
+                <div class="frame-item"></div>
+            </div>
+            <div class="vector-group">
+                <img class="vector-icon3" loading="lazy" alt=""
+                     src="{{ url_for('static', filename='vector2@2x.png') }}"/>
+
+                <img class="akar-iconsgithub-outline-fill3" loading="lazy" alt=""
+                     src="{{ url_for('static', filename='akariconsgithuboutlinefill.svg') }}"/>
+
+                <img class="vector-icon4" loading="lazy" alt=""
+                     src="{{ url_for('static', filename='vector-1@2x.png') }}"/>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content block for child templates -->
+    <div class="content">
+        {% block content %}
+        {% endblock %}
+    </div>
+</div>
+
+
+
+<!-- Bootstrap 4 JavaScript (Optional) -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Ahmad Bio{% endblock %}
+
+{% block content %}
+
+
+    <main class="bio-group">
+        <div class="bio2">
+            <div class="frame-parent3">
+                <div class="frame-parent4">
+                    <div class="helloim-ahmad-container">
+                        <b class="helloim-ahmad2">Hello,I’m Ahmad </b>
+                    </div>
+                    <div class="im-a-software-engineer-wrapper">
+                        <h1 class="im-a-software">I’M A software engineer</h1>
+                    </div>
+                </div>
+                <div class="new-c-v-component">
+                    <div class="after-18-years">
+                        After 20 years of working experience, in project management and
+                        information technology profession, the last 5 years were
+                        dedicated to full-stack web development.
+                    </div>
+                </div>
+            </div>
+            <a href="{{ url_for('cv2') }}" class="view-my-code-frame">
+                <b class="view-my-code2"> VIEW MY CODE</b>
+            </a>
+        </div>
+        <div class="user-picture3">
+            <div class="wrapper-ellipse-12">
+                <img class="wrapper-ellipse-1-inner" alt=""
+                     src="{{ url_for('static', filename='me@2x.png') }}"/>
+            </div>
+            <img class="icon2" loading="lazy" alt=""
+                 src="{{ url_for('static', filename='20240307-221959-12@2x.png') }}"/>
+        </div>
+    </main>
+
+
+{% endblock %}
